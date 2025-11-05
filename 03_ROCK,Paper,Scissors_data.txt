@@ -1,0 +1,3 @@
+Player: Hussain | Wins: 6 | Loses: 11
+Player: Rock | Wins: 1 | Loses: 0
+Player: Ali | Wins: 3 | Loses: 1
